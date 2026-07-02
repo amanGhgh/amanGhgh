@@ -1,6 +1,6 @@
 ## Hi there 👋
 # 💫 About Me:
-🔨 I'm currently working on<br><br>Deepfake Detection system using Explainable AI (XAI) techniques to identify AI-generated fake videos and make the model's decisions transparent and interpretable<br><br>👥 I'm looking to collaborate on<br><br>AI/ML projects focused on Computer Vision, Deepfake Detection, Explainable AI, or any Python-based deep learning applications<br><br>🤝 I'm looking for help with<br><br>Improving deepfake detection model accuracy and exploring advanced XAI tools like SHAP and LIME for better model interpretability<br><br>🌱 I'm currently learning<br><br>Explainable AI (XAI), Deep Learning architectures for video analysis, and SHAP/LIME for model interpretability<br><br>💬 Ask me about<br><br>Python, OpenCV, Computer Vision, Deepfake Detection, Explainable AI, Scikit-learn, MediaPipe, TensorFlow<br><br>⚡ Fun fact<br><br>I'm building a system that doesn't just detect deepfakes — it also explains WHY it thinks a video is fake, because in AI, transparency matters as much as accuracy!<br><br><br>
+I'm an AI & Machine Learning enthusiast
 
 
 ## 🌐 Socials:
